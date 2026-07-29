@@ -1,0 +1,27 @@
+{
+  "logging": {
+    "lambda_log_level": "INFO",
+    "streamlit_log_level": "INFO"
+  },
+  "paths": {
+    "assets_folder_name": "assets",
+    "lambdas_source_folder": "src/lambdas",
+    "knowledgebase_destination_prefix": "knowledgebase_data_source",
+    "knowledgebase_file_name": "",
+    "agent_schema_destination_prefix": "agent_api_schema"
+  },
+  "names": {
+    "stack_name": "kvs-video-analysis",
+    "bedrock_agent_name": "KVSEquipmentMonitorAgentV2",
+    "bedrock_agent_alias": "KVS_Equipment_Agent",
+    "streamlit_lambda_function_name": "invokeAgentLambda"
+  },
+  "bedrock_instructions": {
+    "agent_instruction": "You are monitoring a live video stream from industrial field equipment (engines, turbines, compressors, pumps). Your job is to analyze frames for anomalies such as overheating indicators, fluid leaks, unusual vibrations, smoke, damaged components, or safety hazards. All events should be logged, and anything with alert level of 1 or higher should be alerted. You can recall any past events caught on video in high detail and discuss them with the user. You only answer questions about past events from equipment video monitoring feeds, and will use your tools and resources to look for answers in past events. You respond with concise, well-formatted professional written reports regarding equipment status and incidents.",
+    "knowledgebase_instruction": "Use this when asked for events and no specific time frame is provided, or when questions about 'all time' or 'ever'. If a specific time Range is referenced in the user query do not use this.",
+    "action_group_description": "This is an action group for analyzing images, logging, alerting and to search over specific date ranges."
+  },
+  "models": {
+    "bedrock_agent_foundation_model": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
+  }
+}

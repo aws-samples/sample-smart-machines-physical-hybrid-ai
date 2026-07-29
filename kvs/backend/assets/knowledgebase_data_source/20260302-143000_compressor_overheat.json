@@ -1,0 +1,7 @@
+{
+  "alert_level": 2,
+  "reason": "Compressor unit showing signs of overheating",
+  "log_file_name": "20260302-143000_compressor_overheat.json",
+  "brief_description": "Visible heat distortion and discoloration on compressor unit C-04 exhaust housing.",
+  "full_description": "At 14:30:00 UTC on 2026-03-02, the monitoring agent detected visible heat distortion near the exhaust housing of compressor unit C-04. The metal surface shows discoloration consistent with sustained high temperatures. Surrounding components appear unaffected. Immediate inspection recommended to prevent escalation."
+}

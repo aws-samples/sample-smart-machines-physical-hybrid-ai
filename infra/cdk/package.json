@@ -1,0 +1,38 @@
+{
+  "name": "smartmachines-demo",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "app": "bin/app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "npx aws-cdk"
+  },
+  "dependencies": {
+    "@aws-cdk/aws-bedrock-agentcore-alpha": "^2.221.0-alpha.0",
+    "@aws-sdk/client-apigatewaymanagementapi": "^3.1022.0",
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.1022.0",
+    "@aws-sdk/client-bedrock-agentcore": "^3.1030.0",
+    "@aws-sdk/client-connect": "^3.1030.0",
+    "@aws-sdk/client-iotsitewise": "^3.1022.0",
+    "@aws-sdk/client-lambda": "^3.1023.0",
+    "@aws-sdk/client-sfn": "^3.1022.0",
+    "aws-cdk-lib": "2.221.0",
+    "aws-jwt-verify": "^5.1.1",
+    "cdk-nag": "^2.36.48",
+    "constructs": "^10.4.2",
+    "deploy-time-build": "^0.3.49"
+  },
+  "devDependencies": {
+    "@types/node": "24.6.1",
+    "aws-cdk": "^2.1029.4",
+    "esbuild": "^0.28.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "minimatch": ">=3.1.3"
+  }
+}

@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M65 99H48.309C47.586 99 47 98.414 47 97.691V85.514V72.871V41.309C47 40.586 47.586 40 48.309 40H63.387" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M87.3862 97.6852C87.3862 98.4112 87.9752 99.0002 88.7012 99.0002H98.6912C99.4132 99.0002 100 98.4142 100 97.6902V67.0452V26.3092C100 25.5862 99.4132 25.0002 98.6912 25.0002H88.7012C87.9752 25.0002 87.3862 25.5882 87.3862 26.3142" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.6753 84.5068L20.1933 94.6908C20.0223 95.3928 20.4533 96.1018 21.1553 96.2728L30.6353 98.5828C31.3383 98.7548 32.0473 98.3238 32.2173 97.6208L34.9353 86.4708L39.9483 65.8978L47.7813 33.7528C47.9533 33.0498 47.5223 32.3418 46.8203 32.1708L37.3393 29.8608C36.6363 29.6888 35.9283 30.1198 35.7573 30.8228L26.1143 70.3928L22.6753 84.5068Z" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M85.6909 99H65.3089C64.5869 99 63.9999 98.414 63.9999 97.691V21.309C63.9999 20.586 64.5869 20 65.3089 20H85.6909C86.4139 20 86.9999 20.586 86.9999 21.309V97.691C86.9999 98.414 86.4139 99 85.6909 99Z" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M47 49H64" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M47 54H64" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M87 31H100" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M87 36H100" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M50 90H61" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M50 94H61" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M55 58V71" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M93 48V63" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M77 54H74C72.9 54 72 53.1 72 52V36C72 34.9 72.9 34 74 34H77C78.1 34 79 34.9 79 36V52C79 53.1 78.1 54 77 54Z" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

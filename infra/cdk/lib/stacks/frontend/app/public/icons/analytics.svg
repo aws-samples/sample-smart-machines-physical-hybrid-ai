@@ -1,0 +1,11 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M68 95V53H52V95" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M94 95V43H78V95" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M42 95L42.087 63H26L25.961 95" fill="white"/>
+<path d="M95 30H78L65 40H52L39 50H25" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path d="M68 95V53H52V95" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path d="M94 95V43H78V95" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path d="M42 95L42.087 63H26L25.961 95" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path d="M99 95H21" stroke="#879196" stroke-width="2" stroke-linecap="square"/>
+<path d="M90.5 24L95.5 30L90.5 36" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+</svg>
