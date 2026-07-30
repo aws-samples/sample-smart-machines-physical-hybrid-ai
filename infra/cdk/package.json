@@ -19,7 +19,7 @@
     "@aws-sdk/client-iotsitewise": "^3.1022.0",
     "@aws-sdk/client-lambda": "^3.1023.0",
     "@aws-sdk/client-sfn": "^3.1022.0",
-    "aws-cdk-lib": "2.221.0",
+    "aws-cdk-lib": "2.260.0",
     "aws-jwt-verify": "^5.1.1",
     "cdk-nag": "^2.36.48",
     "constructs": "^10.4.2",
