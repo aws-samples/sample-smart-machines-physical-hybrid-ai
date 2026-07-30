@@ -1,0 +1,1556 @@
+[
+  {
+    "caseId": "SC-2025-001",
+    "title": "Excavator-001 - Coolant System Catastrophic Failure & Emergency Shutdown",
+    "description": "Excavator-001 experienced a critical coolant system failure with multiple alarms triggering simultaneously. Engine temperature reached 95C, coolant level dropped to 60%, and coolant temperature exceeded 92C. Emergency shutdown was activated.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "coolant-system",
+    "machineId": "excavator-001",
+    "machineName": "Excavator-001",
+    "diagnosticCodes": ["C42", "E44", "C62", "C65", "C67", "E08", "S92"],
+    "partsUsed": ["COOL-HOSE-001", "COOL-SEAL-001", "COOL-SEAL-002", "COOL-PUMP-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["critical", "emergency-shutdown", "coolant-leak", "overheating", "multi-alarm"],
+    "metadata": {
+      "operatingHours": 3450,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 14
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "All three alarm lights came on at once - engine high temp, coolant high temp, and coolant low level. I was in the middle of a dig cycle. Display showed codes C42, E44, C62, C65, C67. Machine shut itself down within 5 minutes. I can see coolant pooling under the machine."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Marking this as critical. Mike, do NOT attempt to restart. Was there any warning before the alarms? Any gradual temperature increase or did it all happen suddenly?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+1h",
+        "text": "It came on pretty fast. I noticed the engine temp gauge creeping up about 10 minutes before the alarms went off but figured it was just the heavy load. Then everything hit at once. There's definitely coolant on the ground - looks like it's coming from under the engine area."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+3h",
+        "text": "On site now. Confirmed large coolant puddle. Waiting for engine to cool before inspection. Engine temp has come down to about 80C. Coolant level still reading 60% - confirmed with visual check on expansion tank. Will inspect hoses and water pump once safe."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+5h",
+        "text": "Found the issue. Lower radiator hose connection had a blown seal - the rubber gasket was completely degraded. Coolant was spraying out under pressure. Also found the water pump seal was weeping, likely stressed from running dry. The head gasket looks OK - no signs of combustion gases in coolant. Ordering parts: COOL-HOSE-001, COOL-SEAL-001, COOL-SEAL-002, and replacing the water pump assembly COOL-PUMP-001 as a precaution since it ran dry."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+12h",
+        "text": "Repairs complete. Replaced lower radiator hose kit, both coolant seals, and water pump assembly. System flushed and refilled with fresh 50/50 ethylene glycol mix (45 liters). Pressure tested to 15 PSI - holding steady. Started engine and ran for 30 minutes - temperature stabilized at 83C, all readings normal. Coolant level steady at 100%. All diagnostic codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+14h",
+        "text": "Machine returned to service. Total downtime 14 hours. Adding a note to check coolant hose seals on all excavators during next scheduled maintenance as a preventive measure."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-002",
+    "title": "Excavator-002 - Low Fuel Warning During Extended Operation",
+    "description": "Excavator-002 triggered fuel level low warning (F21) during extended trenching operation. Fuel level at 20% with no refueling station nearby. Operator continued working until fuel reached critical levels.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "fuel-system",
+    "machineId": "excavator-002",
+    "machineName": "Excavator-002",
+    "diagnosticCodes": ["F21", "F22"],
+    "partsUsed": [],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["low-fuel", "scheduling", "refueling", "operational"],
+    "metadata": {
+      "operatingHours": 1820,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 2
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Getting F21 low fuel warning on Excavator-002. Fuel gauge shows 20%. I'm at the far end of the Highway 101 site, fuel truck isn't scheduled until tomorrow morning. Can I keep working or do I need to stop?"
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Lisa, you can continue at reduced load but monitor the gauge closely. At 15% you'll get F23 critical warning - at that point stop and we'll send the fuel truck early. What's your current consumption rate showing?"
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.5h",
+        "text": "Consumption rate showing about 10 L/h. At 20% that gives me roughly 7-8 hours of fuel left. I'll keep an eye on it."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+1h",
+        "text": "Dispatched fuel truck to your location, ETA 90 minutes. Continue working at normal pace. Adding a reminder to adjust refueling schedule for the Highway 101 site - machines out there are running longer shifts than planned."
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+2h",
+        "text": "Fuel truck arrived and topped off. Back to 100%. No issues with the machine, just needed fuel. Suggest we set up a refueling point at the east end of the site for the excavators working out there."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-003",
+    "title": "Excavator-003 - Major Service Required at 5000 Hours",
+    "description": "Excavator-003 approaching 5000 operating hours milestone. Multiple maintenance-due codes active (E13, E14, E15). Machine requires comprehensive overhaul inspection per manufacturer guidelines.",
+    "priority": "high",
+    "status": "in-progress",
+    "category": "engine",
+    "machineId": "excavator-003",
+    "machineName": "Excavator-003",
+    "diagnosticCodes": ["E13", "E14", "E15"],
+    "partsUsed": ["OIL-FILT-001", "ENG-AIR-001", "FUEL-FILT-001", "FUEL-FILT-002", "HYD-FILT-001"],
+    "createdBy": "Sarah Chen (Maintenance Lead)",
+    "tags": ["scheduled-maintenance", "overhaul", "5000-hours", "preventive"],
+    "metadata": {
+      "operatingHours": 4999,
+      "location": "Central Maintenance Yard",
+      "downtimeHours": 48
+    },
+    "comments": [
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0h",
+        "text": "Excavator-003 is at 4999 hours and showing E13, E14, and E15 codes. This unit is overdue for its 1000-hour service and now hitting the 5000-hour major overhaul milestone. Pulling it from rotation for a full inspection. Assigning to Carlos for the comprehensive service."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "Starting the 5000-hour overhaul checklist. Will do: engine compression test, hydraulic system analysis, structural inspection, all wear components evaluation, and all overdue service items. Expecting 2-day downtime minimum. Beginning with engine oil sample for lab analysis."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+8h",
+        "text": "Day 1 progress: Engine compression test completed - all 6 cylinders within spec (420-440 PSI). Oil sample shows normal wear metals. Replaced oil and filter (OIL-FILT-001), air filter (ENG-AIR-001), both fuel filters (FUEL-FILT-001, FUEL-FILT-002). Hydraulic filter replaced (HYD-FILT-001). Coolant looks good - will replace at next interval. Starting structural inspection tomorrow."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+24h",
+        "text": "Day 2: Structural inspection complete - no cracks found on boom, arm, or bucket welds. Swing bearing bolts torqued to spec. Track wear measured - about 60% life remaining on both sides. Hydraulic pump flow test shows 95% efficiency, still well within limits. Valve clearances adjusted. Turbocharger inspected - no play in shaft, no oil leaks. Machine is in very good condition for its hours. Finishing up final checks."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-004",
+    "title": "Excavator-019 - Oil Level Sensor Reading False Low (25%)",
+    "description": "Excavator-019 oil level sensor consistently reading 25% despite manual dipstick showing normal level. Diagnostic code O25 active. Machine operating normally otherwise.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "oil-system",
+    "machineId": "excavator-019",
+    "machineName": "Excavator-019",
+    "diagnosticCodes": ["O25", "O60"],
+    "partsUsed": ["OIL-SENS-003"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["sensor-fault", "oil-level", "false-reading", "sensor-replacement"],
+    "metadata": {
+      "operatingHours": 2800,
+      "location": "Riverdale Construction Site",
+      "downtimeHours": 3
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Oil level gauge on Excavator-019 is showing 25% which seems way too low. I checked with the dipstick and oil is right at the FULL mark. Getting code O25 on the display. Oil pressure and temperature are both normal. Should I keep working?"
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Good catch verifying with the dipstick, Mike. Since oil pressure (45 PSI) and oil temperature (95C) are both in normal range, this is almost certainly a sensor fault, not actual low oil. You can continue operating. We'll schedule sensor replacement for end of shift. Do NOT add oil based on the sensor reading."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+6h",
+        "text": "Replaced oil level sensor (OIL-SENS-003). Old sensor had corroded contacts - tested with multimeter and it was giving a fixed resistance regardless of oil level. New sensor reading 87% which matches the dipstick. Codes O25 and O60 cleared. Quick 3-hour job including cleanup."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+7h",
+        "text": "Good resolution. Adding a note to check oil level sensor condition during 500-hour services on all excavators. These capacitive sensors can corrode in dusty environments."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-005",
+    "title": "Excavator-005 - Coolant Temperature Rising, Degraded Rubber Seal Found",
+    "description": "Operator reported gradually rising coolant temperature during normal digging operations. Coolant temp reached warning zone at 90C. Investigation revealed degraded rubber seal on lower radiator hose connection causing slow coolant leak.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "coolant-system",
+    "machineId": "excavator-005",
+    "machineName": "Excavator-005",
+    "diagnosticCodes": ["C42", "C45", "C61"],
+    "partsUsed": ["COOL-SEAL-001", "COOL-HOSE-001"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["coolant-leak", "rubber-seal", "known-defect", "overheating", "preventive"],
+    "metadata": {
+      "operatingHours": 2650,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 6
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Coolant temp on Excavator-005 has been climbing slowly all morning. Started at normal 83C, now showing 90C and I got a C42 warning. I've reduced the load and engine is idling but temp is still sitting at 89C. Also noticed the coolant level gauge dropped from 80% to about 68%."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Lisa, shut down the engine and let it cool. Don't open the radiator cap. Can you see any coolant on the ground or any steam? We'll get James out there."
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.5h",
+        "text": "Engine is off. I can see a small wet spot on the ground under the engine - looks like coolant. No steam though. It's not a big leak, more like a steady drip."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "On site. Engine has cooled down to 70C. Found the issue - the rubber seal on the lower radiator hose connection is degraded. It's not completely blown but the rubber has hardened and cracked, allowing coolant to seep out under pressure. This is a slow leak that would have gotten worse. Coolant level confirmed at 65% in expansion tank."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+4h",
+        "text": "Replaced the rubber seal (COOL-SEAL-001) and the lower radiator hose kit (COOL-HOSE-001) since the hose showed some surface cracking too. Refilled coolant to 100%, pressure tested to 15 PSI - holding perfectly. This seal degradation looks like a wear issue - the rubber hardens and cracks after 2000+ hours of heat cycling. We should check this on the other excavators."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+6h",
+        "text": "Machine back in service. James, good call on flagging this as a potential fleet issue. I'm adding 'coolant hose seal inspection' to the 500-hour service checklist for all OkTank 3000 excavators. If we see this again on another unit, we'll do a fleet-wide inspection."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-006",
+    "title": "Excavator-012 - Coolant Level Dropping, Same Rubber Seal Defect as Excavator-005",
+    "description": "AI anomaly detection flagged rapid coolant level decrease on Excavator-012. Investigation confirmed the same degraded rubber seal issue previously found on Excavator-005. Fleet-wide inspection recommended.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "coolant-system",
+    "machineId": "excavator-012",
+    "machineName": "Excavator-012",
+    "diagnosticCodes": ["C64", "C65", "C61"],
+    "partsUsed": ["COOL-SEAL-001", "COOL-PUMP-001"],
+    "createdBy": "AI Agent",
+    "tags": ["coolant-leak", "rubber-seal", "known-defect", "fleet-issue", "anomaly-detection", "recurring"],
+    "metadata": {
+      "operatingHours": 3100,
+      "location": "Industrial Park East",
+      "downtimeHours": 8
+    },
+    "comments": [
+      {
+        "author": "AI Agent",
+        "timestamp": "T+0h",
+        "text": "Anomaly detected on Excavator-012: Coolant level has dropped from 82% to 72% over the past 4 hours during normal operation. Rate of decline is 2.5% per hour, which exceeds normal consumption patterns. Coolant temperature is currently 86C (slightly elevated). Diagnostic codes C64 (level dropping fast) and C61 (level low warning) are active. Recommending immediate inspection."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "This looks like the same pattern we saw on Excavator-005 three weeks ago - slow coolant leak with gradual level drop. Operator - can you confirm if you see any coolant under the machine?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+1h",
+        "text": "Just checked underneath. Yes, there's a small puddle forming on the left side, near the water pump area. It's a slow drip, not spraying. Shutting down now as a precaution."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "Confirmed - same rubber seal issue we saw on Excavator-005 last month. This time it's on the water pump connection rather than the radiator hose, but same root cause. The rubber seal has hardened and developed micro-cracks from heat cycling. This unit has 3100 hours, Excavator-005 had 2650 when it failed. Both well over 2000 hours."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+6h",
+        "text": "Replaced the water pump seal (COOL-SEAL-001) and the water pump assembly (COOL-PUMP-001) since the pump showed early signs of bearing wear from running with low coolant. System flushed and refilled. Pressure test passed. All codes cleared."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+7h",
+        "text": "This is the second occurrence of this rubber seal failure in the fleet. Both units had 2000+ hours. I'm recommending a fleet-wide inspection of all coolant system rubber seals on OkTank 3000 excavators with more than 1500 hours. We have 20 excavators - let's check them all during the next scheduled maintenance windows."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+8h",
+        "text": "Agreed. Creating a fleet-wide inspection task. Also contacting OkTank manufacturer to report this as a recurring defect. Updating the preventive maintenance checklist to include coolant seal inspection at every 250-hour service for units over 1500 hours."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-007",
+    "title": "Excavator-004 - Hydraulic Pressure Drop During Lifting Operation",
+    "description": "Operator experienced sudden loss of hydraulic power while lifting heavy load. System pressure dropped from 2900 PSI to 2400 PSI. Machine could not complete lift cycle.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-004",
+    "machineName": "Excavator-004",
+    "diagnosticCodes": ["H22", "H25", "H31"],
+    "partsUsed": ["HYD-FILT-001", "HYD-VALVE-002"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["hydraulic-pressure", "pressure-drop", "lifting-failure", "relief-valve"],
+    "metadata": {
+      "operatingHours": 4200,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 10
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Was lifting a full bucket load on Excavator-004 and the boom just stopped going up. Hydraulic pressure gauge dropped to around 2400 PSI. Got codes H22 and H25 on the display. I lowered the bucket safely but can't do any heavy lifting now. Lighter operations seem to work but anything under load and the pressure just falls off."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Mike, stop operations. Hydraulic pressure that low could mean a pump issue or relief valve problem. Is there any unusual noise from the pump area? Any visible hydraulic fluid leaks?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0.75h",
+        "text": "No visible leaks. The pump does sound a bit different - kind of a higher pitched whine when I try to load it up. Fluid level shows 82% which is okay."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+3h",
+        "text": "Ran diagnostic tests. Pump flow test shows output is down about 15% from spec. Checked the relief valve and it's opening prematurely at 2500 PSI instead of the 3300 PSI setting. The hydraulic filter was also heavily restricted - filter bypass was open. I think the contaminated fluid caused the relief valve to partially stick. Starting with filter replacement and relief valve service."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+8h",
+        "text": "Replaced hydraulic filter (HYD-FILT-001) - it was completely saturated with fine debris. Rebuilt the relief valve (HYD-VALVE-002) - found scoring on the poppet seat from contamination. Flushed the system and refilled. Pressure now holding at 2950 PSI under load, relief valve cracking at 3280 PSI. Pump noise is gone. Flow test shows 98% efficiency. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+10h",
+        "text": "Machine back in service. Root cause was contaminated hydraulic fluid causing filter bypass and relief valve malfunction. Scheduling hydraulic fluid analysis on all units that share the same fluid supply. Also moving up the hydraulic filter change interval from 1000 to 750 hours for quarry site machines due to higher dust exposure."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-008",
+    "title": "Excavator-006 - Engine Stall During Heavy Digging",
+    "description": "Excavator-006 engine stalled unexpectedly during heavy rock digging. Engine RPM dropped from 1800 to 0 within seconds. No prior warning codes. Fuel level adequate.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "engine",
+    "machineId": "excavator-006",
+    "machineName": "Excavator-006",
+    "diagnosticCodes": ["E08", "E04"],
+    "partsUsed": ["ENG-FUEL-001", "FUEL-FILT-001", "FUEL-FILT-002"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["engine-stall", "fuel-injectors", "fuel-system", "unexpected-shutdown"],
+    "metadata": {
+      "operatingHours": 3780,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 12
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-006 just died on me. I was digging into hard rock, engine was running at about 1800 RPM, and it just dropped to zero. No gradual loss of power, it just quit. Display is showing E08 code. Fuel level is at 55% so it's not out of fuel. Tried to restart twice but it cranks and won't fire."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Lisa, don't keep cranking - you'll drain the battery. Wait for James. Was the engine running rough at all before the stall? Any black smoke or unusual exhaust?"
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.5h",
+        "text": "Now that I think about it, the RPM was a bit jumpy the last hour or so. It would fluctuate maybe 100-200 RPM at idle which isn't normal. And there was some light black smoke during heavy digging. I assumed it was just the heavy load."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "On site. Checked fuel system first - primary fuel filter is heavily contaminated with water. Drained fuel separator bowl and got a lot of water out. This machine was last fueled two days ago. The water in the fuel likely caused injector issues leading to the erratic RPM (explains the E04 code in history) and eventually the stall."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+8h",
+        "text": "Replaced both fuel filters (FUEL-FILT-001, FUEL-FILT-002). Drained and cleaned the water separator. Pulled and tested all 6 injectors - two had scoring on the nozzle tips from water damage, replaced the full injector set (ENG-FUEL-001). Bled the fuel system, engine started and runs smooth. Let it idle for 30 minutes then loaded it - no RPM fluctuation, no smoke. All clear."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+12h",
+        "text": "Root cause: water contamination in fuel supply. Checking the fuel storage tank at Quarry Site Alpha for water ingress. Adding daily water separator draining to the pre-shift checklist for all machines at this site. Machine returned to service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-009",
+    "title": "Excavator-007 - Hydraulic Pump Cavitation and Whining Noise",
+    "description": "Operator reported high-pitched whining noise from hydraulic pump area. Pump showing erratic pressure readings and low RPM. Suspected pump cavitation.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-007",
+    "machineName": "Excavator-007",
+    "diagnosticCodes": ["H35", "H24", "H02"],
+    "partsUsed": ["HYD-PUMP-005", "HYD-FILT-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["hydraulic-pump", "cavitation", "noise", "suction-filter"],
+    "metadata": {
+      "operatingHours": 5100,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 6
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-007 has a loud whining noise coming from the pump area, especially when I operate the boom. Hydraulic pressure gauge is jumping around between 2500-2800 PSI instead of staying steady. Got codes H35 and H24. The machine is slow to respond and feels sluggish."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Classic cavitation symptoms. Mike, check the hydraulic fluid level for me - what does the sight glass show?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+1.25h",
+        "text": "Fluid level shows about 78%. Also the fluid looks a bit foamy through the sight glass."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "Confirmed cavitation. The suction filter was 90% blocked - restricting flow to the pump which was causing it to cavitate. Fluid is aerated from the cavitation which explains the foaming. Replaced the suction filter and hydraulic return filter (HYD-FILT-001). Also replaced the pump seal kit (HYD-PUMP-005) because cavitation can damage the internal seals. Topped off fluid to 100%."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+5h",
+        "text": "Ran the system for an hour to purge air. Whining noise is completely gone. Pressure steady at 2900 PSI under load. Pump RPM tracking engine RPM correctly. The foaming has cleared up. This machine was at 5100 hours - the suction filter hadn't been changed at the 1000-hour interval. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+6h",
+        "text": "Back in service. This was a missed maintenance item. Cross-checking all excavator service records to make sure hydraulic filter changes are on schedule."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-010",
+    "title": "Excavator-008 - Oil Pressure Fluctuating at Idle",
+    "description": "Oil pressure gauge showing erratic readings at idle, varying between 25-40 PSI. Pressure stabilizes under load. No other symptoms observed.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "oil-system",
+    "machineId": "excavator-008",
+    "machineName": "Excavator-008",
+    "diagnosticCodes": ["O25", "O21"],
+    "partsUsed": ["OIL-PUMP-001", "OIL-FILT-001"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["oil-pressure", "fluctuating", "idle", "oil-pump-wear"],
+    "metadata": {
+      "operatingHours": 6200,
+      "location": "Riverdale Construction Site",
+      "downtimeHours": 8
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Oil pressure on Excavator-008 is bouncing around at idle. It swings between 25 and 40 PSI - the needle just won't stay still. When I bring the RPM up to working speed it settles at 48 PSI and stays steady. Got code O25. Oil level is fine at 88% on the dipstick."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "O25 at idle with normal pressure at operating RPM usually points to oil pump wear. This unit has 6200 hours. When was the last oil and filter change?"
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.75h",
+        "text": "Last oil change was at 6000 hours according to the service sticker. So only 200 hours ago."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+3h",
+        "text": "Oil analysis from the drain sample shows elevated copper and lead particles - consistent with oil pump gear wear. The pump is original at 6200 hours which is at the upper end of its service life. Pressure at idle is marginal because the worn gears can't maintain sufficient flow at low RPM. Replacing the oil pump and filter."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+7h",
+        "text": "Replaced oil pump (OIL-PUMP-001) and oil filter (OIL-FILT-001). Fresh oil. Idle pressure now steady at 32 PSI, operating pressure 50 PSI. No fluctuation. Ran for 2 hours across all operating ranges - rock solid. All codes cleared. This pump lasted well - 6200 hours is about 20% beyond the expected service life."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-011",
+    "title": "Excavator-009 - Left Track Tension Critical Low, Machine Drifting",
+    "description": "Excavator-009 left track excessively loose, causing machine to drift left during travel. Track sag measured at 80mm, well beyond the 30-50mm specification.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "track-system",
+    "machineId": "excavator-009",
+    "machineName": "Excavator-009",
+    "diagnosticCodes": ["T22", "T23", "T70"],
+    "partsUsed": ["TRK-CYL-001", "TRK-SEAL-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["track-tension", "track-loose", "tension-cylinder", "drifting"],
+    "metadata": {
+      "operatingHours": 3400,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 5
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-009 keeps pulling to the left when I try to drive straight. The left track looks really loose - I can see way more sag than the right side. Getting T22, T23, and T70 codes. The machine handled fine yesterday."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Measured track sag: left side is 80mm, right side is 40mm (within spec). That's a huge difference. The T70 code makes sense - the speed mismatch from unequal tension. Checking the left tension cylinder now."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Found the problem. The left track tension cylinder has a slow hydraulic leak at the seal. Grease is seeping out of the cylinder, which is why the tension dropped overnight. The seal is worn - probably from the rocky terrain at this site. Going to replace the seal kit and recharge the cylinder."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+4h",
+        "text": "Replaced left tension cylinder seal kit (TRK-SEAL-001) and recharged the tension cylinder (TRK-CYL-001). Left track sag now at 38mm. Right side at 40mm - both within spec and balanced. Track speed mismatch resolved. All codes cleared. Tested travel in both directions - tracks straight."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+5h",
+        "text": "Back in service. Rocky terrain accelerates track component wear. Adding track tension check to the daily pre-shift checklist for Mountain View Subdivision machines."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-012",
+    "title": "Excavator-010 - Engine RPM Erratic with Black Smoke",
+    "description": "Engine RPM fluctuating 200+ RPM during operation with intermittent black smoke from exhaust. Performance degraded. Air filter restriction suspected.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "engine",
+    "machineId": "excavator-010",
+    "machineName": "Excavator-010",
+    "diagnosticCodes": ["E04", "E03"],
+    "partsUsed": ["ENG-AIR-001", "ENG-AIR-002"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["rpm-erratic", "black-smoke", "air-filter", "turbocharger", "performance"],
+    "metadata": {
+      "operatingHours": 2100,
+      "location": "Industrial Park East",
+      "downtimeHours": 4
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-010 engine is surging. RPM jumps around even when I hold the throttle steady. Under heavy load it drops below 1200 RPM and I see black smoke puffing out the exhaust. Codes E04 and E03 are showing. It feels like the engine is struggling to breathe."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Lisa, check the air filter restriction indicator on the side of the air cleaner housing. Is the red flag showing?"
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+1.25h",
+        "text": "Yes, the red indicator is fully extended. Didn't notice it during my walkaround this morning."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2.5h",
+        "text": "Replaced air filter element (ENG-AIR-001) - it was completely caked with fine dust. This site has a lot of silica dust from the concrete work nearby. Also inspected the turbocharger (ENG-AIR-002) intake - found dust buildup on the compressor wheel. Cleaned the turbo compressor side and checked for shaft play - bearing is still good. Replaced the air filter and reset the restriction indicator."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3.5h",
+        "text": "Engine running smooth now. RPM steady at 1500 idle, 1900 under load with no fluctuation. No black smoke. Boost pressure back to normal. The restricted air filter was starving the engine of air, causing rich running (black smoke) and RPM instability. At this dusty site we should be checking the air filter restriction indicator daily and changing the filter every 125 hours instead of 250."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-013",
+    "title": "Excavator-011 - Hydraulic Fluid Temperature High Warning",
+    "description": "Hydraulic fluid temperature reached 83C during summer operations with ambient temperature of 38C. Oil cooler suspected of reduced efficiency.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-011",
+    "machineName": "Excavator-011",
+    "diagnosticCodes": ["H42", "H45"],
+    "partsUsed": ["HYD-COOL-001", "HYD-COOL-003"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["hydraulic-temp", "overheating", "oil-cooler", "summer-heat", "ambient-temp"],
+    "metadata": {
+      "operatingHours": 4500,
+      "location": "Desert Ridge Project",
+      "downtimeHours": 6
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Hydraulic temp on Excavator-011 has been climbing all day. Ambient is 38C out here at Desert Ridge. Fluid temp just hit 83C and I got the H42 warning. The machine is getting sluggish. I've been reducing my work rate but it keeps climbing. H45 just popped up too - temp rising fast."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Mike, idle the machine and let the hydraulics cool down. In 38C ambient we're pushing the cooling system hard. Can you feel air blowing from the hydraulic oil cooler? Is the cooler fan running?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0.75h",
+        "text": "I went around back - the cooler fan is running but it doesn't seem as strong as it should be. And the cooler fins are packed with dust. I can barely see through them."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Cleaned the oil cooler fins with compressed air - pulled out a solid mat of dust and debris. The cooler fan motor (HYD-COOL-003) is running slow - bearings are worn. Also tested the cooler core (HYD-COOL-001) with an infrared thermometer - there's a 25C delta across it which should be closer to 35-40C. The core has internal scale buildup reducing heat transfer."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+5h",
+        "text": "Replaced oil cooler assembly (HYD-COOL-001) and cooler fan (HYD-COOL-003). New cooler showing 38C delta across the core. Fluid temp stabilized at 72C even in this heat. For desert operations I recommend cleaning cooler fins weekly and checking fan operation. All codes cleared."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-014",
+    "title": "Excavator-013 - Right Track Binding, Seized Roller Bearing",
+    "description": "Right track showing high tension with low speed. Operator reports grinding noise and resistance when traveling. Roller bearing suspected seized.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "track-system",
+    "machineId": "excavator-013",
+    "machineName": "Excavator-013",
+    "diagnosticCodes": ["T74", "T57", "T12"],
+    "partsUsed": ["TRK-ROLLER-001", "TRK-ROLLER-002"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["track-binding", "roller-bearing", "seized", "grinding-noise"],
+    "metadata": {
+      "operatingHours": 5800,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 8
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-013 has a bad grinding noise from the right track area. It's worse when traveling and the machine is pulling to the right. The right track feels like it's dragging. Display shows T74 (right track binding), T57 (right track tension high), and T12 (right track speed low). The right track is noticeably hotter than the left when I put my hand near the rollers."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Stop traveling immediately, Lisa. A seized roller can damage the track chain and frame if you keep running on it. Shut down and wait for James."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Found it. Third bottom roller from the front on the right side is completely seized. The bearing has failed and the roller is locked solid. There's a flat spot worn into it already. The carrier roller above it is also running rough - bearings are on their way out. Both need replacement. The track chain links around the seized roller show some accelerated wear but nothing critical yet."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+7h",
+        "text": "Replaced the seized track roller and the worn carrier roller (TRK-ROLLER-001, TRK-ROLLER-002). Inspected all remaining rollers on both sides - they're all within acceptable wear limits. Adjusted right track tension back to 65 kN. Travel tested - no binding, no noise, straight tracking. This unit has 5800 hours on the original rollers, which is about the expected service life for quarry work. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+8h",
+        "text": "Back in service. Scheduling roller inspection for all excavators over 5000 hours. Quarry work is harder on undercarriage components than typical construction."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-015",
+    "title": "Excavator-014 - Oil Temperature Critical High During Summer",
+    "description": "Engine oil temperature exceeded 110C during heavy operation in high ambient temperatures. Oil cooler fan not engaging properly.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "oil-system",
+    "machineId": "excavator-014",
+    "machineName": "Excavator-014",
+    "diagnosticCodes": ["O43", "O44", "O42"],
+    "partsUsed": ["OIL-COOL-003", "OIL-COOL-002"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["oil-temp", "overheating", "oil-cooler-fan", "summer-heat", "critical"],
+    "metadata": {
+      "operatingHours": 3600,
+      "location": "Desert Ridge Project",
+      "downtimeHours": 5
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Oil temp on Excavator-014 hit 112C and climbing. Got O43 critical high alarm with audible buzzer. Shutting down immediately. Ambient is 36C out here. Oil pressure is still at 42 PSI but the temp just kept going up. Started getting O44 (rising fast) about 15 minutes before the critical alarm."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Good call shutting down. Let it cool for at least 30 minutes before anyone inspects. Carlos, can you get out to Desert Ridge? Two oil/coolant overheating cases from that site this month."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "On site. Engine cooled to 85C. Checked the oil cooler - the cooler fan is not spinning at all. The fan motor has failed - no voltage reaching it. Traced the wiring and found the oil cooler thermostat (OIL-COOL-002) is stuck closed, so it never signals the fan to start. Without the fan, the oil cooler can't dissipate enough heat in this ambient temperature."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+4h",
+        "text": "Replaced oil cooler fan (OIL-COOL-003) and oil cooler thermostat (OIL-COOL-002). The old thermostat tested open at 125C instead of the normal 95C activation point - way too high. New thermostat activates at 95C as designed. Ran engine under load for 45 minutes in this heat - oil temp peaked at 102C and stabilized. Fan cycling on and off correctly. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+5h",
+        "text": "Back in service. For Desert Ridge machines, adding oil cooler thermostat function check to the weekly inspection. The extreme heat out there is stress-testing every cooling component."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-016",
+    "title": "Excavator-015 - Fuel Consumption Abnormally High",
+    "description": "Fuel consumption rate consistently reading 18-20 L/h during normal medium-load operations. Expected rate is 10-14 L/h. No leaks visible.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "fuel-system",
+    "machineId": "excavator-015",
+    "machineName": "Excavator-015",
+    "diagnosticCodes": ["F32", "F33"],
+    "partsUsed": ["FUEL-INJ-001", "FUEL-FILT-001"],
+    "createdBy": "AI Agent",
+    "tags": ["fuel-consumption", "high-consumption", "injectors", "efficiency"],
+    "metadata": {
+      "operatingHours": 4800,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 6
+    },
+    "comments": [
+      {
+        "author": "AI Agent",
+        "timestamp": "T+0h",
+        "text": "Anomaly detected on Excavator-015: Fuel consumption rate has averaged 18.5 L/h over the past 3 shifts during medium-load trenching operations. Historical average for this machine under similar conditions is 12.2 L/h. This represents a 52% increase in fuel consumption. No fuel leaks detected in telemetry. Diagnostic codes F32 and F33 active."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+1h",
+        "text": "52% increase is significant. Lisa, have you noticed anything different about how Excavator-015 is running? Any smoke, rough idle, power loss?"
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+2h",
+        "text": "Now that you mention it, there's a slight miss at idle sometimes. And when I push it hard I see some grey-ish smoke. The power seems normal though - it digs fine, just burns through fuel like crazy. I've been refueling every shift instead of every other shift."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+4h",
+        "text": "Pulled and tested all 6 fuel injectors. Injectors 2 and 5 have poor spray patterns - instead of a fine mist they're dribbling. This causes incomplete combustion (grey smoke) and wasted fuel. The fuel filter was also partially clogged which reduces fuel pressure to the injectors. At 4800 hours these injectors are past their expected service life."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+6h",
+        "text": "Replaced full injector set (FUEL-INJ-001) and fuel filter (FUEL-FILT-001). Ran the machine for 2 hours on medium load - consumption rate now averaging 11.8 L/h which is right in the normal range. No smoke, no miss at idle. All codes cleared. Estimated fuel savings of about 50 liters per shift."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-017",
+    "title": "Excavator-016 - Hydraulic Fluid Level Dropping, Cylinder Seal Leak",
+    "description": "Hydraulic fluid level gradually decreasing over several days. No visible external leaks from hoses. Investigation needed to locate source.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-016",
+    "machineName": "Excavator-016",
+    "diagnosticCodes": ["H61", "H64", "H65"],
+    "partsUsed": ["HYD-SEAL-001", "HYD-HOSE-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["hydraulic-leak", "cylinder-seal", "fluid-loss", "boom-cylinder"],
+    "metadata": {
+      "operatingHours": 4100,
+      "location": "Riverdale Construction Site",
+      "downtimeHours": 10
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "I've been topping off hydraulic fluid on Excavator-016 for the past three days. Level keeps dropping from 85% to about 72% each shift. I can't see any leaks on the ground or on the hoses. Today it triggered H61 low warning and H64 for dropping fast. Something is leaking but I can't find where."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "If there's no external leak visible, it could be an internal leak - cylinder bypass or a hose weeping under the machine where you can't see it easily. James, can you do a thorough inspection including the boom, arm, and bucket cylinders?"
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "Did a full inspection with the engine running and all cylinders articulated. Found two issues: 1) The boom cylinder rod seal on the right side has a slow weep - you can see a thin film of oil on the rod when the boom extends. 2) There's a high-pressure hose behind the boom foot that's rubbing against a bracket and has worn through the outer cover. It's not leaking yet but the reinforcement wire is exposed."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+8h",
+        "text": "Replaced the boom cylinder seal kit (HYD-SEAL-001) and the worn high-pressure hose (HYD-HOSE-001). Rerouted the hose away from the bracket and added a protective sleeve. Topped off hydraulic fluid to 100%. Ran for 3 hours with no level change. The cylinder seal was the main source of the fluid loss. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+10h",
+        "text": "Good find on the hose rubbing issue - that could have been a catastrophic failure. Adding hose routing inspection to the weekly checks. Machine back in service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-018",
+    "title": "Excavator-017 - Track Speed Mismatch and Tension Imbalance",
+    "description": "Machine pulling to one side during travel. Left and right track speeds differ by more than 0.5 km/h. Track tensions found unequal.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "track-system",
+    "machineId": "excavator-017",
+    "machineName": "Excavator-017",
+    "diagnosticCodes": ["T70", "T71", "T72"],
+    "partsUsed": [],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["track-alignment", "tension-imbalance", "speed-mismatch", "adjustment"],
+    "metadata": {
+      "operatingHours": 1900,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 2
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-017 won't track straight. When I try to go forward it pulls noticeably to the right. I have to keep correcting with the left track. Display shows T70 speed mismatch, T71 tension imbalance, and T72. This started after we moved the machine across the muddy section of the site yesterday."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+0.5h",
+        "text": "Lisa, this sounds like a tension issue from the mud. When machines travel through deep mud, debris can pack into the track and throw off the tension. Let me come out and check the measurements."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Confirmed. Left track sag is 55mm, right track sag is 32mm. Left is too loose, right is tight. Both tracks have significant mud packed between the links and around the sprockets. The mud is pushing the right track tension artificially high and the left lost some tension from the idler sliding. No component damage - just needs cleaning and adjustment."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Cleaned packed mud from both tracks, sprockets, and rollers. Adjusted both track tensions to 40mm sag (65 kN). Travel tested - straight tracking, no pull. Left speed 3.2 km/h, right speed 3.2 km/h. All codes cleared. For muddy conditions, operators should clean tracks at the end of each shift to prevent buildup."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-019",
+    "title": "Excavator-018 - Engine RPM High Warning, Throttle Cable Issue",
+    "description": "Engine RPM spiking above 2200 intermittently without operator input. Throttle does not return to idle smoothly. Governor and throttle cable suspected.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "engine",
+    "machineId": "excavator-018",
+    "machineName": "Excavator-018",
+    "diagnosticCodes": ["E05", "E09"],
+    "partsUsed": ["ENG-THROT-001", "ENG-GOV-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["rpm-high", "throttle-cable", "governor", "safety-concern"],
+    "metadata": {
+      "operatingHours": 3200,
+      "location": "Industrial Park East",
+      "downtimeHours": 4
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Engine on Excavator-018 keeps revving up on its own. I'll be idling and suddenly the RPM shoots up to 2200-2300 for a few seconds then comes back down. It's doing it more and more frequently. When I use the throttle, sometimes it sticks at high RPM and takes a while to come back down. Got E05 and E09 codes. This feels unsafe."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Mike, shut down immediately. An intermittent throttle issue is a safety concern - if it sticks at high RPM during operation it could lead to E06 overspeed. Do not restart until inspected."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Found two problems. First, the throttle cable (ENG-THROT-001) has a kink in it where it routes around the engine mount. The cable sheath is cracked and the inner cable is binding at the kink - this is why it sticks and then releases. Second, the governor linkage (ENG-GOV-001) has excessive play in the pivot bushings, which allows the RPM to overshoot when the cable does release."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3.5h",
+        "text": "Replaced throttle cable (ENG-THROT-001) with proper routing - added a guide clip to prevent it rubbing on the engine mount. Rebuilt the governor assembly (ENG-GOV-001) with new pivot bushings. Throttle operation is now smooth with immediate return to idle. RPM steady at 750 idle, 2000 max governed with no overshoot. All codes cleared. Tested across full range for 30 minutes."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+4h",
+        "text": "Good catch, Mike, for flagging this as unsafe. Adding throttle cable routing inspection to the 250-hour service. Machine cleared for return to service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-020",
+    "title": "Excavator-020 - Hydraulic Pump Stalled, Drive Belt Broken",
+    "description": "Complete loss of hydraulic function. Pump RPM reading zero with engine running. Operator reports sudden snap sound followed by loss of all hydraulic controls.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-020",
+    "machineName": "Excavator-020",
+    "diagnosticCodes": ["H05", "H22", "H23"],
+    "partsUsed": ["HYD-PUMP-003", "HYD-PUMP-004"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["pump-stalled", "belt-broken", "no-hydraulics", "critical-failure"],
+    "metadata": {
+      "operatingHours": 2900,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 6
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "I just lost ALL hydraulics on Excavator-020. I heard a loud snap sound and then nothing - boom, arm, bucket, swing, travel - none of it works. Engine is still running fine. Display shows H05 pump stalled, H22 and H23 pressure critical. I'm stuck with the bucket in the air."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.1h",
+        "text": "Lisa, stay in the cab. With the bucket in the air and no hydraulics, do NOT exit until we get someone there. Keep the engine running - sometimes there's enough residual pressure to lower the boom slowly using the emergency lowering valve under the cab. Check your operator's manual section on emergency procedures."
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.25h",
+        "text": "Found the emergency boom lowering valve. Slowly lowered the boom to the ground. Shutting down engine now. Safe to exit."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Pump drive belt is completely broken - found it shredded on the engine compartment floor. That's the snap Lisa heard. The belt has been running for 2900 hours without replacement. Also found the pump drive coupling (HYD-PUMP-004) is showing significant wear on the splines - the belt failure may have been accelerated by coupling misalignment."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+5h",
+        "text": "Replaced pump drive belt (HYD-PUMP-003) and drive coupling (HYD-PUMP-004). Aligned the pump to spec - was about 0.5mm off which is enough to cause premature belt wear. Pump running, pressure at 2900 PSI, pump RPM matching engine RPM correctly. All functions tested - boom, arm, bucket, swing, travel all working. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+6h",
+        "text": "Belt replacement should be a 1000-hour item. Adding pump alignment check to the 500-hour service. Good use of the emergency lowering valve, Lisa - that's exactly what it's for. Machine back in service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-021",
+    "title": "Excavator-004 - Coolant Thermostat Stuck Closed, Overheating",
+    "description": "Coolant temperature rising despite low engine load. Thermostat suspected stuck closed, preventing coolant flow to radiator.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "coolant-system",
+    "machineId": "excavator-004",
+    "machineName": "Excavator-004",
+    "diagnosticCodes": ["C42", "C47", "E42"],
+    "partsUsed": ["COOL-THERM-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["thermostat", "stuck-closed", "overheating", "coolant-flow"],
+    "metadata": {
+      "operatingHours": 2200,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 3
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Coolant temp on Excavator-004 is at 90C and climbing even though I'm just doing light grading work. This shouldn't be enough load to heat it up. Coolant level is fine at 82%. Getting C42 and C47 codes. The upper radiator hose feels cool to the touch which doesn't seem right if the engine is that hot."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+0.5h",
+        "text": "Cold upper radiator hose with hot engine is a classic thermostat-stuck-closed symptom. The thermostat isn't opening so coolant can't circulate to the radiator. Shut down and I'll be there in 30 minutes."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Removed thermostat (COOL-THERM-001). Tested in hot water - it doesn't open at all, even at 100C. It should open at 82C. The wax pellet inside has failed. Installed new thermostat, verified it opens at 82C in test. Refilled coolant, ran engine for 20 minutes - temp stabilized at 84C. Upper radiator hose now hot to touch. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+3h",
+        "text": "Quick fix. Thermostat replacement is a 2000-hour item per the maintenance schedule. This one failed early at 2200 hours. Machine back in service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-022",
+    "title": "Excavator-006 - Oil Leak from Engine Seal Kit",
+    "description": "Significant oil puddle found under Excavator-006 during morning walk-around inspection. Oil level dropped to 72%. Rear main seal leaking.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "oil-system",
+    "machineId": "excavator-006",
+    "machineName": "Excavator-006",
+    "diagnosticCodes": ["O62", "O65", "O64"],
+    "partsUsed": ["OIL-SEAL-001", "OIL-LINE-001"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["oil-leak", "engine-seal", "critical-low", "morning-inspection"],
+    "metadata": {
+      "operatingHours": 4100,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 12
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Found a big puddle of engine oil under Excavator-006 during my pre-shift walkaround. The oil level is reading 72% which is critical low. This machine was fine when I parked it yesterday at end of shift - oil was at 88%. Looks like it leaked overnight. Codes O62, O65, and O64 are active."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Do NOT start the engine. 72% oil level means it lost about 5 liters overnight. That's a major leak. Carlos, this is the same Excavator-006 that had the fuel injector issue last month - can you inspect?"
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "Inspected underneath with good lighting. The rear main engine seal is leaking badly - oil is seeping past the seal and running down the bellhousing. There's also a weeping oil line on the return side from the oil cooler. The main seal failure is the primary source - it's been getting worse gradually (the oil trail pattern shows older dried oil underneath the fresh leak). The cooler return line fitting is just loose."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+10h",
+        "text": "Replaced engine oil seal kit (OIL-SEAL-001) including rear main seal, front crank seal, and valve cover gaskets. Also replaced the oil cooler return line (OIL-LINE-001) since the fitting threads were damaged. New oil and filter. Ran for 1 hour - no leaks, oil level steady at 100%, pressure 48 PSI. All codes cleared. The rear main seal was hardened and cracked - typical failure mode at 4000+ hours."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+12h",
+        "text": "Back in service. Good catch on the walkaround, Lisa. If that leak had continued for another shift of operation, we could have had a catastrophic oil pressure loss. Adding rear main seal inspection to the 2000-hour service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-023",
+    "title": "Excavator-007 - Fuel Leak Suspected, Fuel Odor in Cab",
+    "description": "Operator reports strong diesel fuel odor inside the cab during operation. Fuel consumption higher than normal but no visible leak on walkaround.",
+    "priority": "high",
+    "status": "resolved",
+    "category": "fuel-system",
+    "machineId": "excavator-007",
+    "machineName": "Excavator-007",
+    "diagnosticCodes": ["F35", "F33"],
+    "partsUsed": ["FUEL-LINE-001", "FUEL-CAP-001"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["fuel-leak", "fuel-odor", "cab-smell", "fuel-line", "safety"],
+    "metadata": {
+      "operatingHours": 5200,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 4
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Strong diesel smell inside the cab of Excavator-007 when I'm running. It's been getting worse over the past two days. My fuel consumption seems higher than normal too - codes F35 and F33 are showing. I did a walkaround but can't see any dripping anywhere. The smell seems to come through the ventilation."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Fuel odor in the cab is a safety concern - diesel fumes are harmful. Shut down and ventilate the cab. James, check the fuel system including the tank area and any lines that run near the cab ventilation intake."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Found it. There's a fuel line that runs along the right side of the engine bay near the cab fresh air intake. The line has a hairline crack at a junction fitting - it's not dripping fuel but it's weeping vapor under fuel pressure. With the engine running, the fuel pump pressurizes the line and vapor escapes, gets pulled into the cab ventilation. Also found the fuel tank cap gasket is deteriorated, allowing fuel vapor to escape from the tank filler area."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3.5h",
+        "text": "Replaced the fuel line kit (FUEL-LINE-001) in the engine bay and the fuel tank cap (FUEL-CAP-001). Pressure tested the fuel system - no leaks. Ran the engine for 45 minutes with cab ventilation on full - no fuel odor at all. The cracked fuel line was a safety issue - fuel vapor near a hot engine is a fire risk. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+4h",
+        "text": "Machine back in service. This is a reminder to take fuel odor reports seriously. Adding fuel line routing inspection near cab air intake to the 500-hour checklist."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-024",
+    "title": "Excavator-008 - Hydraulic Pressure Critical High, Relief Valve Stuck",
+    "description": "Hydraulic system pressure spiked to 3350 PSI during normal operation. Relief valve not opening at set point. Risk of hose or fitting failure.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-008",
+    "machineName": "Excavator-008",
+    "diagnosticCodes": ["H51", "H50", "H52"],
+    "partsUsed": ["HYD-VALVE-002"],
+    "createdBy": "AI Agent",
+    "tags": ["high-pressure", "relief-valve", "overpressure", "safety", "critical"],
+    "metadata": {
+      "operatingHours": 6300,
+      "location": "Riverdale Construction Site",
+      "downtimeHours": 4
+    },
+    "comments": [
+      {
+        "author": "AI Agent",
+        "timestamp": "T+0h",
+        "text": "Critical alert on Excavator-008: Hydraulic system pressure reached 3350 PSI, exceeding the 3300 PSI critical threshold. Relief valve (set at 3300 PSI) does not appear to be functioning as pressure has exceeded the relief setting. Codes H51 (critical high pressure) and H52 (relief valve active) are contradictory - pressure should not exceed 3300 PSI if relief valve is working. Immediate shutdown recommended to prevent hose or fitting rupture."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.1h",
+        "text": "This is dangerous - overpressure can cause hose rupture which is a serious injury hazard. Lisa, shut down Excavator-008 immediately. Do not operate the hydraulics at all."
+      },
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0.25h",
+        "text": "Shutting down. I did notice the controls felt unusually stiff right before the alarm went off."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "Tested relief valve. It's stuck closed - scored internally and will not open even at 4000+ PSI on the test bench. This is a 6300-hour unit and the relief valve has never been serviced. The internal poppet is contaminated with varnish deposits from degraded hydraulic fluid. If we hadn't caught this, the next time an operator held a cylinder at end of stroke, a hose could have burst at 3500+ PSI."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+3.5h",
+        "text": "Replaced relief valve assembly (HYD-VALVE-002). New valve tested and verified cracking at 3280 PSI, fully open at 3300 PSI - within spec. Inspected all hoses and fittings for damage from the overpressure event - all holding. System pressure now normal at 2900 PSI operating. All codes cleared. This valve should be serviced every 2000 hours."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-025",
+    "title": "Excavator-009 - Engine Won't Start After Weekend",
+    "description": "Engine cranks but does not fire after sitting idle over the weekend. Battery voltage adequate. Fuel system air ingestion suspected.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "engine",
+    "machineId": "excavator-009",
+    "machineName": "Excavator-009",
+    "diagnosticCodes": ["E07"],
+    "partsUsed": ["FUEL-FILT-002"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["no-start", "fuel-system", "air-in-fuel", "water-separator", "weekend"],
+    "metadata": {
+      "operatingHours": 3450,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 2
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-009 won't start this Monday morning. Engine cranks strong - battery is good - but it won't fire. Tried three times with proper glow plug wait. Was running fine Friday afternoon. Getting E07 code - RPM zero with key on. Fuel level is at 45%."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+0.5h",
+        "text": "Mike, check the water separator bowl on the fuel filter. Is there water visible in the clear bowl?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0.75h",
+        "text": "Yeah, the bowl is about half full of water. I should have checked that."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Drained the water separator - a lot of water came out, about 200ml. The water separator filter element (FUEL-FILT-002) was saturated and not separating effectively. Replaced it. Bled the fuel system to purge air that entered when the water blocked fuel flow. Engine started on second attempt. It rained heavily Saturday night - there may be water ingress into the fuel tank through the tank vent or filler cap."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Engine running normally. No rough running, no smoke. Checked the fuel tank filler cap seal - it's slightly worn and may be allowing rainwater in during heavy downpours. Ordering a replacement cap. In the meantime, operators should drain the water separator daily, especially after rain. Code E07 cleared."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-026",
+    "title": "Excavator-010 - Left Track Slipping in Wet Conditions",
+    "description": "Left track losing traction and slipping during travel on wet slope. Track pads worn and sprocket showing advanced wear. Machine unable to climb grades safely.",
+    "priority": "high",
+    "status": "in-progress",
+    "category": "track-system",
+    "machineId": "excavator-010",
+    "machineName": "Excavator-010",
+    "diagnosticCodes": ["T05", "T24", "T75"],
+    "partsUsed": ["TRK-PAD-001", "TRK-SPRK-001"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["track-slipping", "worn-pads", "sprocket-wear", "wet-conditions", "safety"],
+    "metadata": {
+      "operatingHours": 5500,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": 16
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Left track on Excavator-010 keeps slipping when I try to go up the grade to the upper pad. It's wet from last night's rain but the right track grips fine. The left track just spins. Getting T05 slipping code and T24 tension dropping. I backed off the slope safely but can't continue working up there."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Inspected left track. The rubber pads are worn down to about 3mm tread depth - they should be minimum 15mm for this terrain. The left drive sprocket also shows hooked teeth from advanced wear, which is contributing to the track jumping on the sprocket. Right side is also worn but has about 8mm tread remaining. With 5500 hours, this is expected wear life for quarry/construction pads."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+2h",
+        "text": "Ordering track pads (TRK-PAD-001) for the full left side and left drive sprocket (TRK-SPRK-001). James, estimate for parts arrival?"
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "Parts lead time is 1-2 business days for the pads and sprocket from OkTank. The machine can do flat work on dry ground in the meantime but should NOT attempt slopes. Will schedule replacement when parts arrive."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-027",
+    "title": "Excavator-011 - Multiple Sensor Failures, CAN Bus Issue",
+    "description": "Multiple sensors reporting errors simultaneously. Engine temp, oil pressure, and hydraulic pressure sensors all showing invalid readings. CAN bus communication suspected.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "multi-system",
+    "machineId": "excavator-011",
+    "machineName": "Excavator-011",
+    "diagnosticCodes": ["S80", "S81", "E40", "O20", "H20"],
+    "partsUsed": ["ENG-WIRE-001"],
+    "createdBy": "AI Agent",
+    "tags": ["multi-sensor", "can-bus", "communication-error", "wiring", "electrical"],
+    "metadata": {
+      "operatingHours": 4600,
+      "location": "Industrial Park East",
+      "downtimeHours": 8
+    },
+    "comments": [
+      {
+        "author": "AI Agent",
+        "timestamp": "T+0h",
+        "text": "Multiple sensor errors detected on Excavator-011: Engine temperature (E40), oil pressure (O20), and hydraulic pressure (H20) sensors all reporting invalid/erratic readings simultaneously. System-wide code S80 (multiple sensor failures) and S81 (CAN bus communication error) active. Pattern suggests communication system failure rather than individual sensor failures."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Three sensors failing at the same time is almost certainly a wiring or CAN bus issue. Mike, shut it down - we can't trust any of the gauges right now."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "CAN bus diagnostic shows intermittent communication on the engine harness branch. Traced the wiring harness and found a section near the exhaust manifold where the insulation has melted from heat exposure. The wires inside are chafing against each other and shorting intermittently. This affects all sensors on this branch (engine temp, oil pressure, and the hydraulic pressure sensor which shares this harness run)."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+7h",
+        "text": "Replaced the engine wiring harness (ENG-WIRE-001) with proper heat-shielding routed away from the exhaust. Added an additional heat shield bracket to protect the new harness. All sensors now reading correctly: engine temp 84C, oil pressure 48 PSI, hydraulic pressure 2900 PSI. CAN bus diagnostics show clean communication, no errors. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+8h",
+        "text": "Root cause was heat damage to wiring harness from proximity to exhaust. Adding harness routing and heat shield inspection to the 1000-hour service. Machine back in service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-028",
+    "title": "Excavator-013 - Oil Pressure High at Cold Start",
+    "description": "Oil pressure spiking to 65+ PSI during cold morning starts. Pressure normalizes after warm-up but O50 warning triggers daily.",
+    "priority": "low",
+    "status": "resolved",
+    "category": "oil-system",
+    "machineId": "excavator-013",
+    "machineName": "Excavator-013",
+    "diagnosticCodes": ["O50"],
+    "partsUsed": ["OIL-VALVE-001"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["oil-pressure-high", "cold-start", "pressure-relief", "winter"],
+    "metadata": {
+      "operatingHours": 5900,
+      "location": "Quarry Site Alpha",
+      "downtimeHours": 3
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Every morning for the past week when I cold-start Excavator-013, the oil pressure gauge pegs at 65+ PSI and I get the O50 high pressure warning. After about 10 minutes of warm-up it settles back to normal 48 PSI. The mornings have been cold lately - around 5C. Is this normal?"
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Some pressure spike at cold start is normal because the oil is thick, but 65+ PSI with O50 triggering means the pressure relief valve should be opening and isn't doing its job. It should limit pressure to 60 PSI regardless of oil viscosity."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Tested the oil pressure relief valve (OIL-VALVE-001). It's cracking at 68 PSI instead of the 60 PSI setting. The valve spring has taken a set from age - at 5900 hours it's past its service life. During warm operation the oil is thin enough that pressure doesn't reach the relief setting, which is why it only shows up cold. Replaced the relief valve."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "New relief valve installed, tested - cracking at 58 PSI, fully open at 60 PSI. Simulated cold start conditions by letting the engine sit for an hour. Cold start pressure now peaks at 58 PSI and the relief valve opens smoothly. No O50 code. This is a wear item that should be replaced at the 2000-hour service."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-029",
+    "title": "Excavator-014 - Hydraulic Pump RPM Mismatch, Belt Slipping",
+    "description": "Hydraulic pump RPM not matching engine RPM. Pump running 15-20% slower than expected. Belt slipping under load.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "hydraulic-system",
+    "machineId": "excavator-014",
+    "machineName": "Excavator-014",
+    "diagnosticCodes": ["H03", "H04"],
+    "partsUsed": ["HYD-PUMP-003"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["pump-rpm", "belt-slipping", "mismatch", "glazed-belt"],
+    "metadata": {
+      "operatingHours": 3700,
+      "location": "Desert Ridge Project",
+      "downtimeHours": 2
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-014 hydraulics feel weak - the boom raises slower than normal and I can hear a squealing noise when I load up the bucket. Display is showing H03 pump RPM mismatch and H04 erratic. The machine works but it's noticeably slower than usual."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+0.5h",
+        "text": "Squealing under load is usually a belt slipping. Can you check if the pump drive belt looks shiny or glazed on the inside surface?"
+      },
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0.75h",
+        "text": "Popped the engine cover. The belt does look shiny and smooth instead of having the normal ribbed texture. And it feels loose - I can push it in about 20mm."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Replaced pump drive belt (HYD-PUMP-003). Old belt was glazed from the desert heat and had stretched beyond the tensioner's adjustment range. New belt tensioned to spec - 10mm deflection under 10kg force. Pump RPM now matching engine RPM: engine at 1800 RPM, pump at 1800 RPM with no slip. No more squealing. Boom speed back to normal. All codes cleared. In desert conditions, belts should be inspected every 250 hours and replaced at 750 hours instead of 1000."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-030",
+    "title": "Excavator-015 - Coolant Level Sensor Error, Intermittent False Alarms",
+    "description": "Coolant level sensor triggering intermittent false low-level alarms. Actual coolant level verified normal by visual inspection. Sensor float sticking.",
+    "priority": "low",
+    "status": "resolved",
+    "category": "coolant-system",
+    "machineId": "excavator-015",
+    "machineName": "Excavator-015",
+    "diagnosticCodes": ["C60", "C61"],
+    "partsUsed": ["COOL-SENS-002"],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["sensor-fault", "false-alarm", "coolant-level", "intermittent"],
+    "metadata": {
+      "operatingHours": 4850,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 2
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-015 keeps giving me coolant low level warnings but every time I check the expansion tank it's right at the MAX line. It happens randomly - sometimes 3 times a shift, sometimes not at all. C60 and C61 codes. I'm tired of getting false alarms but I also don't want to ignore a real one if it happens."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1h",
+        "text": "Intermittent false readings from the coolant level sensor usually means the float mechanism is sticking. At 4850 hours, scale buildup on the float guide can cause it to stick at the low position temporarily and then release. I'll swap the sensor."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+2h",
+        "text": "Replaced coolant level sensor (COOL-SENS-002). The old sensor float guide was coated with calcium scale from hard water in the coolant mix. When the machine vibrates, the float would stick low then pop back up - hence the intermittent false readings. New sensor reading 95% which matches the visual level. Recommend using distilled water for coolant mixing to prevent scale buildup. All codes cleared."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-031",
+    "title": "Excavator-016 - Engine Overheating During Idle - Cooling Fan Belt",
+    "description": "Engine temperature rising during idle periods despite no load. Cooling fan not providing adequate airflow. Fan belt worn and slipping.",
+    "priority": "medium",
+    "status": "resolved",
+    "category": "engine",
+    "machineId": "excavator-016",
+    "machineName": "Excavator-016",
+    "diagnosticCodes": ["E43", "E47"],
+    "partsUsed": ["ENG-COOL-005", "ENG-COOL-004"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["overheating", "idle", "fan-belt", "cooling-fan", "slipping"],
+    "metadata": {
+      "operatingHours": 4150,
+      "location": "Riverdale Construction Site",
+      "downtimeHours": 3
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Weird one on Excavator-016. Engine temp stays fine when I'm working hard but it starts climbing when I idle or do light work. Right now I'm just sitting at idle and the temp is at 92C. Under load it's fine at 85C. Got E43 and E47 codes. Coolant level is fine."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+0.5h",
+        "text": "That's unusual but makes sense if the cooling fan isn't pulling enough air at low RPM. At high RPM there's more airflow regardless, but at idle the fan is the primary airflow source for the radiator. I'll check the fan system."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+1.5h",
+        "text": "Found it. The fan belt (ENG-COOL-005) is worn and glazed - slipping at idle RPM where the belt speed is lowest. At higher RPM there's enough friction to keep it spinning but at idle it barely turns the fan. The fan itself (ENG-COOL-004) is also cracked on two blades which reduces airflow even when spinning. The belt slipping has been happening gradually - the fan hub shows heat discoloration from the slipping belt."
+      },
+      {
+        "author": "James Park (Technician)",
+        "timestamp": "T+3h",
+        "text": "Replaced fan belt (ENG-COOL-005) and cooling fan (ENG-COOL-004). New belt tensioned to spec. Fan now spinning at proper speed at all RPMs - you can feel strong airflow from the radiator even at idle. Idled the engine for 30 minutes - temp stable at 83C. All codes cleared."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-032",
+    "title": "Excavator-018 - Hydraulic Fluid Contamination, Milky Appearance",
+    "description": "Hydraulic fluid appears milky white through sight glass, indicating water contamination. System performance degraded with jerky movements.",
+    "priority": "high",
+    "status": "in-progress",
+    "category": "hydraulic-system",
+    "machineId": "excavator-018",
+    "machineName": "Excavator-018",
+    "diagnosticCodes": ["H67", "H24"],
+    "partsUsed": [],
+    "createdBy": "Lisa Nguyen (Operator)",
+    "tags": ["contamination", "water-in-fluid", "milky-fluid", "hydraulic-flush"],
+    "metadata": {
+      "operatingHours": 3250,
+      "location": "Industrial Park East",
+      "downtimeHours": 24
+    },
+    "comments": [
+      {
+        "author": "Lisa Nguyen (Operator)",
+        "timestamp": "T+0h",
+        "text": "Hydraulic fluid on Excavator-018 looks milky white through the sight glass. It was clear yesterday. The boom and arm movements are jerky and the machine sounds different - kind of a whining noise. Codes H67 contamination and H24 pressure unstable."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "Milky fluid is water contamination. Stop immediately - water in hydraulic fluid will damage the pump, valves, and cylinders. Do NOT operate. Carlos, we need a full flush on this one."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "Confirmed water contamination. Drained a fluid sample - tested at 3.2% water content, acceptable limit is 0.1%. The hydraulic tank breather cap is missing, and it rained heavily two days ago. Water entered through the open breather port directly into the tank. The tank is 280 liters so we're looking at approximately 9 liters of water mixed in. Need to do a complete system drain, flush, filter change, and refill. Ordering 280 liters of ISO VG 46 hydraulic fluid."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+4h",
+        "text": "Fluid ordered, arrival tomorrow morning. Carlos, while we wait, can you inspect the pump and valve internals for water damage?"
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+6h",
+        "text": "Pulled the pump cover plate - no visible corrosion or etching on the internal surfaces yet. We caught this early enough. The control valves also look clean. Once we flush and refill, the machine should be fine. The missing breather cap is the root cause - someone removed it and didn't replace it, probably during the last fluid level check."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-033",
+    "title": "Excavator-020 - Track Control System Fault, Unable to Travel",
+    "description": "Excavator-020 unable to travel in any direction. Both tracks unresponsive to controls. Swing and work functions operate normally. Track control valve suspected.",
+    "priority": "critical",
+    "status": "resolved",
+    "category": "track-system",
+    "machineId": "excavator-020",
+    "machineName": "Excavator-020",
+    "diagnosticCodes": ["T76", "T02", "T11"],
+    "partsUsed": ["TRK-VALVE-001", "TRK-VALVE-002"],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["no-travel", "track-control", "control-valve", "immobile"],
+    "metadata": {
+      "operatingHours": 3000,
+      "location": "Highway 101 Extension Project",
+      "downtimeHours": 8
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Excavator-020 won't move. I can swing, dig, and operate the boom and arm fine, but when I push the travel levers absolutely nothing happens. Both tracks are dead. Display shows T76 track control fault, T02 left track zero speed, T11 right track zero speed. Parking brake is released, I double-checked."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.25h",
+        "text": "All work functions operating normally but no travel means the main hydraulics are fine - the issue is specific to the travel circuit. Carlos, the travel control valves share a pilot pressure supply. Could be a pilot issue or both valves stuck."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+2h",
+        "text": "Checked pilot pressure to the track control valves - it's present and at correct pressure (500 PSI). The issue is both track control valves (TRK-VALVE-001, TRK-VALVE-002) are stuck in neutral. Disassembled the left valve first - the spool is seized from varnish buildup. The hydraulic fluid hasn't been changed in over 1500 hours (should be 1000). The degraded fluid left deposits on the valve spools. Since both valves share the same fluid, both are affected."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+7h",
+        "text": "Replaced both track control valves (TRK-VALVE-001, TRK-VALVE-002). While I was at it, changed the hydraulic fluid and filters since the contaminated fluid caused this. Travel tested in all directions - both tracks responding correctly. Speed and tension readings normal. This was a maintenance-induced failure - the late fluid change allowed varnish to build up. All codes cleared."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+8h",
+        "text": "Machine back in service. This is an expensive lesson in sticking to the maintenance schedule. Hydraulic fluid changes at 1000 hours are not optional. Cross-checking all excavator maintenance logs for overdue fluid changes."
+      }
+    ]
+  },
+  {
+    "caseId": "SC-2025-034",
+    "title": "Excavator-017 - Multi-System Alarms During Thunderstorm, Electrical Damage",
+    "description": "Multiple systems showing faults after nearby lightning strike during thunderstorm. ECM communication errors, sensor failures across engine and hydraulic systems.",
+    "priority": "critical",
+    "status": "open",
+    "category": "multi-system",
+    "machineId": "excavator-017",
+    "machineName": "Excavator-017",
+    "diagnosticCodes": ["S80", "S81", "S82", "E01", "H40", "H60"],
+    "partsUsed": [],
+    "createdBy": "Mike Torres (Operator)",
+    "tags": ["lightning", "electrical-damage", "multi-system", "ecm", "weather"],
+    "metadata": {
+      "operatingHours": 1950,
+      "location": "Mountain View Subdivision",
+      "downtimeHours": null
+    },
+    "comments": [
+      {
+        "author": "Mike Torres (Operator)",
+        "timestamp": "T+0h",
+        "text": "Lightning hit near Excavator-017 during the storm - maybe 50 meters away. The whole display went crazy for a second then came back with a wall of error codes. S80, S81, S82, and a bunch of sensor errors. I shut down immediately. The machine started fine when I tried but the gauges are all reading erratically. Some sensors seem stuck at zero."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+0.5h",
+        "text": "Do NOT operate after a nearby lightning strike. Even indirect strikes can damage the ECM and sensor electronics through ground currents. This needs a full electrical diagnostic. Tagging machine out of service until Carlos can inspect."
+      },
+      {
+        "author": "Carlos Rivera (Senior Technician)",
+        "timestamp": "T+3h",
+        "text": "Preliminary inspection: ECM is intermittently losing communication (S82). RPM sensor reads zero even when engine is running (E01). Hydraulic temperature sensor stuck at -40C which is obviously wrong (H40). Hydraulic level sensor reading 0% when tank is full (H60). Checking for damage to the main grounding strap and wiring harness. This looks like a ground surge damaged several sensor circuits. Need to test each sensor and the ECM individually. This may require the ECM to be sent to OkTank for bench testing or replacement."
+      },
+      {
+        "author": "Sarah Chen (Maintenance Lead)",
+        "timestamp": "T+4h",
+        "text": "Carlos, get us a full assessment and parts list. Contacting OkTank technical support for guidance on post-lightning-strike diagnostic procedures. This machine stays out of service until we're 100% confident in the electrical system integrity. Filing an insurance claim as well."
+      }
+    ]
+  }
+]

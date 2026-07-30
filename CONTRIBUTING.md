@@ -1,59 +1,63 @@
-# Contributing Guidelines
+# Contributing
 
-Thank you for your interest in contributing to our project. Whether it's a bug report, new feature, correction, or additional
-documentation, we greatly value feedback and contributions from our community.
+Thank you for your interest in contributing to Smart Machines! We welcome bug reports, feature requests, and pull requests.
 
-Please read through this document before submitting any issues or pull requests to ensure we have all the necessary
-information to effectively respond to your bug report or contribution.
+## How to Contribute
 
+### Reporting Bugs
 
-## Reporting Bugs/Feature Requests
+Open an issue describing:
+- What you expected to happen
+- What actually happened
+- Steps to reproduce
+- Your environment (OS, Node.js version, AWS region)
 
-We welcome you to use the GitHub issue tracker to report bugs or suggest features.
+### Feature Requests
 
-When filing an issue, please check existing open, or recently closed, issues to make sure somebody else hasn't already
-reported the issue. Please try to include as much information as you can. Details like these are incredibly useful:
+Open an issue with the `enhancement` label describing:
+- The problem you're trying to solve
+- Your proposed solution
+- Any alternatives you considered
 
-* A reproducible test case or series of steps
-* The version of our code being used
-* Any modifications you've made relevant to the bug
-* Anything unusual about your environment or deployment
+### Pull Requests
 
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/my-feature`)
+3. Make your changes
+4. Ensure CDK synthesizes without errors (`cd infra/cdk && npx cdk synth`)
+5. Commit with a descriptive message (`git commit -m "feat: add widget support"`)
+6. Push to your fork (`git push origin feature/my-feature`)
+7. Open a Pull Request against `main`
 
-## Contributing via Pull Requests
-Contributions via pull requests are much appreciated. Before sending us a pull request, please ensure that:
+### Development Setup
 
-1. You are working against the latest source on the *main* branch.
-2. You check existing open, and recently merged, pull requests to make sure someone else hasn't addressed the problem already.
-3. You open an issue to discuss any significant work - we would hate for your time to be wasted.
+See [DEPLOYMENT.md](DEPLOYMENT.md) for full setup instructions. Quick start:
 
-To send us a pull request, please:
+```bash
+cd infra/cdk && npm install
+npx cdk synth   # verify no errors
+```
 
-1. Fork the repository.
-2. Modify the source; please focus on the specific change you are contributing. If you also reformat all the code, it will be hard for us to focus on your change.
-3. Ensure local tests pass.
-4. Commit to your fork using clear commit messages.
-5. Send us a pull request, answering any default questions in the pull request interface.
-6. Pay attention to any automated CI failures reported in the pull request, and stay involved in the conversation.
+### Code Style
 
-GitHub provides additional document on [forking a repository](https://help.github.com/articles/fork-a-repo/) and
-[creating a pull request](https://help.github.com/articles/creating-a-pull-request/).
+- TypeScript for CDK and Lambda handlers (esbuild bundled)
+- Python 3.12 for Docker-based Lambdas
+- React + Cloudscape Design System for the frontend
+- Use inclusive language (see table below)
 
+### Inclusive Language
 
-## Finding contributions to work on
-Looking at the existing issues is a great way to find something to contribute on. As our projects, by default, use the default GitHub issue labels (enhancement/bug/duplicate/help wanted/invalid/question/wontfix), looking at any 'help wanted' issues is a great place to start.
+| Don't use | Use instead |
+|---|---|
+| master | primary, main |
+| slave | replica, secondary |
+| whitelist | allowlist |
+| blacklist | denylist |
 
+## Security
 
-## Code of Conduct
-This project has adopted the [Amazon Open Source Code of Conduct](https://aws.github.io/code-of-conduct).
-For more information see the [Code of Conduct FAQ](https://aws.github.io/code-of-conduct-faq) or contact
-opensource-codeofconduct@amazon.com with any additional questions or comments.
+If you discover a potential security issue, please do NOT open a public issue. Instead, email [aws-security@amazon.com](mailto:aws-security@amazon.com).
 
+## License
 
-## Security issue notifications
-If you discover a potential security issue in this project we ask that you notify AWS/Amazon Security via our [vulnerability reporting page](http://aws.amazon.com/security/vulnerability-reporting/). Please do **not** create a public github issue.
-
-
-## Licensing
-
-See the [LICENSE](LICENSE) file for our project's licensing. We will ask you to confirm the licensing of your contribution.
+By contributing, you agree that your contributions will be licensed under the MIT-0 License.

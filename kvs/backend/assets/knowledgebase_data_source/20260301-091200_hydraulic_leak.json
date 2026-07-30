@@ -1,0 +1,7 @@
+{
+  "alert_level": 1,
+  "reason": "Minor hydraulic fluid leak detected",
+  "log_file_name": "20260301-091200_hydraulic_leak.json",
+  "brief_description": "Small fluid accumulation observed beneath hydraulic pump HP-02.",
+  "full_description": "At 09:12:00 UTC on 2026-03-01, the monitoring agent detected a small pool of dark fluid beneath hydraulic pump HP-02. The accumulation is approximately 15cm in diameter and was not present in frames from 30 minutes prior. Rate of accumulation appears slow. No immediate safety risk but should be inspected during next maintenance window."
+}

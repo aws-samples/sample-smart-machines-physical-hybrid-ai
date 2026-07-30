@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M92 85V99H14V21H92V49" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M95.5 63C95.5 65.485 93.485 67.5 91 67.5C88.515 67.5 86.5 65.485 86.5 63C86.5 60.515 88.515 58.5 91 58.5C93.485 58.5 95.5 60.515 95.5 63Z" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M104.979 62.9785C104.513 71.9545 90.1154 86.9995 90.1154 86.9995C90.1154 86.9995 77.4424 71.9545 77.0144 62.9785C76.6464 55.2675 83.2744 48.9995 90.9974 48.9995C98.7194 48.9995 105.419 54.4965 104.979 62.9785Z" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path d="M14 45H92" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path d="M14 72H80" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path d="M41 21V99" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path d="M67 21V99" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M86 29C86 31.235 82 35 82 35C82 35 78 31.235 78 29C78 26.765 79.791 25 82 25C84.209 25 86 26.765 86 29Z" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="82" cy="29" r="1" fill="#879196"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M26 55C26 57.235 22 61 22 61C22 61 18 57.235 18 55C18 52.765 19.791 51 22 51C24.209 51 26 52.765 26 55Z" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="22" cy="55" r="1" fill="#879196"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M62 82C62 84.235 58 88 58 88C58 88 54 84.235 54 82C54 79.765 55.791 78 58 78C60.209 78 62 79.765 62 82Z" stroke="#879196" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="58" cy="82" r="1" fill="#879196"/>
+</svg>

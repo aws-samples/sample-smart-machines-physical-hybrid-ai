@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M65 38H39V78H6V82H114V44C114 40.686 111.313 38 108 38H70" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M114 78H75" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M69 100V82H86V100" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M65 57H70V21H65V57Z" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M70 21H81V31H70" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M43 51V82" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M43 38V48" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

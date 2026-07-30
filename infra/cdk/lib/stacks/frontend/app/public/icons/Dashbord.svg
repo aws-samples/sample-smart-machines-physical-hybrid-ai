@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Building Blocks/Charts &#38; Graphs/Bar Chart 1">
+<g id="Background Fill">
+<path id="Fill 1" fill-rule="evenodd" clip-rule="evenodd" d="M42 93V39H26V93" fill="white"/>
+<path id="Fill 2" fill-rule="evenodd" clip-rule="evenodd" d="M68 93V26H52V93" fill="white"/>
+<path id="Fill 3" fill-rule="evenodd" clip-rule="evenodd" d="M94 93L94.087 63H78L77.961 93" fill="white"/>
+</g>
+<g id="Outline">
+<path id="Stroke 4" d="M42 93V39H26V93" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path id="Stroke 6" d="M68 93V26H52V93" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path id="Stroke 8" d="M94 93L94.087 63H78L77.961 93" stroke="#879196" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/>
+<path id="Stroke 10" d="M99 93H21" stroke="#879196" stroke-width="2" stroke-linecap="square"/>
+</g>
+</g>
+</svg>

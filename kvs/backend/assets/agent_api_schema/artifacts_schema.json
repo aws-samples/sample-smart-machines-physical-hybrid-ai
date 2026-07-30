@@ -1,0 +1,111 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "KVS Equipment Monitor API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/analyze_grid": {
+      "get": {
+        "summary": "Analyze an image grid from equipment camera",
+        "description": "Use this endpoint to analyze an image grid when motion is detected. Provide the image filename for analysis. Only use this when provided an image file name, do not make up your own.",
+        "operationId": "analyzeGrid",
+        "parameters": [
+          {
+            "name": "image_file_name",
+            "in": "query",
+            "required": true,
+            "description": "The name of the image file to analyze.",
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "monitoring_instructions",
+            "in": "query",
+            "required": true,
+            "description": "Additional monitoring instructions. If none available, provide None.",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Analysis result",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/log": {
+      "get": {
+        "summary": "Log a detected event",
+        "description": "Log a detected event by passing the relevant JSON string. Used to record events in storage.",
+        "operationId": "logEvent",
+        "parameters": [
+          {
+            "name": "detected_event_data",
+            "in": "query",
+            "required": true,
+            "description": "JSON string containing event data to log.",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Log result",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/alert": {
+      "get": {
+        "summary": "Send an alert",
+        "description": "Send an alert based on a detected event. Typically used to notify administrators.",
+        "operationId": "sendAlert",
+        "parameters": [
+          {
+            "name": "detected_event_data",
+            "in": "query",
+            "required": true,
+            "description": "JSON string containing event data for the alert.",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Alert result",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/search_dates": {
+      "get": {
+        "summary": "Search events by date range",
+        "description": "Answer a question about events in a given date range. Use the format YYYYMMDD-HHMMSS for dates.",
+        "operationId": "searchDates",
+        "parameters": [
+          {
+            "name": "user_question",
+            "in": "query",
+            "required": true,
+            "description": "The question or query about historical events.",
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "date_range",
+            "in": "query",
+            "required": true,
+            "description": "JSON string with start and end timestamps in format {start: YYYYMMDD-HHMMSS, end: YYYYMMDD-HHMMSS}.",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Search result",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    }
+  }
+}

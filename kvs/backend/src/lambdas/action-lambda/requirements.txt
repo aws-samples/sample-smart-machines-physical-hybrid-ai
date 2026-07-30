@@ -1,0 +1,4 @@
+boto3>=1.34.70
+botocore>=1.34.70
+aws_lambda_powertools[all]>=3.6.0
+aws_xray_sdk>=2.14.0
