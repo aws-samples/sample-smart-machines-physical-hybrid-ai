@@ -214,10 +214,17 @@ export class KnowledgeBaseStack extends Stack {
         exports.handler = async (event) => {
           if (event.RequestType === "Delete") return { PhysicalResourceId: event.PhysicalResourceId || "sync" };
           const client = new BedrockAgentClient({});
-          await client.send(new StartIngestionJobCommand({
-            knowledgeBaseId: event.ResourceProperties.KnowledgeBaseId,
-            dataSourceId: event.ResourceProperties.DataSourceId,
-          }));
+          try {
+            await client.send(new StartIngestionJobCommand({
+              knowledgeBaseId: event.ResourceProperties.KnowledgeBaseId,
+              dataSourceId: event.ResourceProperties.DataSourceId,
+            }));
+          } catch (err) {
+            // Log but don't fail — sync can be retried manually or on next deploy.
+            // Common cause: OpenSearch network policy not yet propagated or overridden
+            // by account-level guardrails blocking public access.
+            console.warn("Ingestion sync failed (non-fatal):", err.message);
+          }
           return { PhysicalResourceId: "sync" };
         };
       `),

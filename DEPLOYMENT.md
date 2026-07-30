@@ -147,9 +147,36 @@ aws cloudformation wait stack-delete-complete --stack-name dev-smart-mach-v3-ev 
 npx cdk deploy "dev/smart-mach-v3-ev" -c pipeline="" --method=direct
 ```
 
-### OpenSearch index not found (Knowledge Base)
+### Knowledge Base sync fails with 401 (OpenSearch network policy)
 
-If the knowledge base sync fails with a 401 error, the OpenSearch network policy may need to allow public access for Bedrock ingestion. Check the network policy in the OpenSearch Serverless console.
+If the knowledge base stack fails with `[http_exception] server returned 401`, the OpenSearch Serverless network policy is blocking Bedrock from accessing the collection.
+
+The CDK code deploys the network policy with `AllowFromPublic: true` (required for Bedrock KB ingestion), but some AWS accounts have Config rules, SCPs, or guardrails that automatically override this to enforce VPC-only access.
+
+To fix, update the network policy manually:
+
+```bash
+# Get the current policy version
+aws opensearchserverless get-security-policy --name "smart-mach-v3-kb-net" --type network --region us-east-1
+
+# Update to allow public access (required for Bedrock ingestion)
+aws opensearchserverless update-security-policy \
+  --name "smart-mach-v3-kb-net" \
+  --type network \
+  --policy-version "<CURRENT_VERSION>" \
+  --policy '[{"Rules":[{"Resource":["collection/smart-mach-v3-kb"],"ResourceType":"collection"},{"Resource":["collection/smart-mach-v3-kb"],"ResourceType":"dashboard"}],"AllowFromPublic":true}]' \
+  --region us-east-1
+```
+
+Then redeploy the stack. If it's stuck in `UPDATE_ROLLBACK_FAILED`:
+
+```bash
+aws cloudformation continue-update-rollback --stack-name dev-smart-mach-v3-knowledge-base --region us-east-1 --resources-to-skip SyncTrigger
+aws cloudformation wait stack-update-rollback-complete --stack-name dev-smart-mach-v3-knowledge-base --region us-east-1
+npx cdk deploy "dev/smart-mach-v3-knowledge-base" -c pipeline="" --method=direct
+```
+
+> **Note:** The sync Lambda is fault-tolerant — if the ingestion job fails, the stack deployment still succeeds. You can trigger sync manually from the Bedrock console or on the next deploy.
 
 ### Docker build fails
 
