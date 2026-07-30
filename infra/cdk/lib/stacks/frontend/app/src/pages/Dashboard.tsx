@@ -305,7 +305,7 @@ function MachineChat({ machineName }: { machineName: string }) {
     if (e.key === "Enter" && !e.shiftKey && !composingRef.current && e.keyCode !== 229) { e.preventDefault(); handleSend(); }
   };
 
-  const localizedMachine = locale === "ja" ? machineName.replace("Excavator-0*", "掘削機").replace(/Excavator-(\d+)/, "掘削機$1").replace("EV-", "EV-") : machineName;
+  const localizedMachine = locale === "ja" ? machineName.replace("Excavator-0*", "掘削機").replace(/Excavator-(\d+)/, "掘削機$1") : machineName;
   const suggestions = [
     t("dashboard.suggest.diagnose").replace("{machine}", localizedMachine),
     t("dashboard.suggest.telemetry").replace("{machine}", localizedMachine),
